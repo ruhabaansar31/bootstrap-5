@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(67,4,94);
+}
+h1 {
+    margin: 120px;
+    display: flex;
+    justify-content: center;
+    /* flex-direction: column; */
+}
+button.accordion-button.collapsed {
+    color: #ebe3e3;
+    background-color: rgb(67, 4, 94);
+    font-weight: 500;
+}
+h1 {
+    color: white;
+}
+.accordion-body {
+    background-color: rgb(67,4,94);
+    color: white;
+}
